@@ -1,0 +1,250 @@
+{
+  "name": "Frosted Blue Dark",
+  "dark": true,
+  "author": "MiloFeng",
+  "parentTheme": "Islands Dark",
+  "editorScheme": "Frosted Blue Dark",
+  "colors": {
+    "shell": "#080B13",
+    "panel": "#151C28",
+    "alternate": "#1C2635",
+    "editor": "#10161F",
+    "surface": "#1E2736",
+    "input": "#121925",
+    "edge": "#222C3C",
+    "outline": "#5A6D8A",
+    "rim": "#60739A",
+    "clear": "#00000000",
+    "ink": "#DCE5F2",
+    "nav": "#C9D6E6",
+    "status": "#B9C8DC",
+    "muted": "#93A4BC",
+    "hover": "#222D3E",
+    "selected": "#2A3648",
+    "selectedInk": "#F2F7FF",
+    "inactive": "#212C3C",
+    "completion": "#2C3A52",
+    "match": "#8FC0F0",
+    "brand": "#2D6BCF",
+    "white": "#FFFFFF",
+    "focus": "#79B0E8",
+    "link": "#79B0E8",
+    "error": "#F5798A",
+    "warning": "#E5B775",
+    "success": "#8FC978",
+    "run": "#286547"
+  },
+  "ui": {
+    "*": {
+      "background": "panel",
+      "borderColor": "edge",
+      "separatorColor": "rim",
+      "foreground": "ink",
+      "infoForeground": "muted",
+      "acceleratorForeground": "muted",
+      "shortcutForeground": "muted",
+      "hoverBackground": "hover",
+      "selectionBackground": "selected",
+      "selectionForeground": "selectedInk",
+      "selectionInactiveBackground": "inactive",
+      "focusColor": "focus",
+      "underlineColor": "focus",
+      "modifiedItemForeground": "link"
+    },
+    "MainWindow": {
+      "background": "shell"
+    },
+    "MainToolbar": {
+      "background": "shell",
+      "inactiveBackground": "shell",
+      "Icon.background": "shell",
+      "separatorColor": "edge",
+      "borderColor": "clear",
+      "Dropdown.transparentHoverBackground": "hover",
+      "Icon.pressedBackground": "selected",
+      "Dropdown.pressedBackground": "selected"
+    },
+    "ToolWindow": {
+      "Stripe.background": "shell",
+      "background": "panel",
+      "Header.background": "panel",
+      "Header.inactiveBackground": "panel",
+      "Header.borderColor": "edge",
+      "Stripe.separatorColor": "edge",
+      "Stripe.borderColor": "clear",
+      "borderColor": "clear",
+      "Button.foreground": "muted",
+      "Button.hoverBackground": "hover",
+      "HeaderTab.selectedBackground": "selected",
+      "HeaderTab.selectedInactiveBackground": "inactive",
+      "Button.selectedBackground": "brand",
+      "Button.selectedForeground": "white"
+    },
+    "StatusBar": {
+      "background": "shell",
+      "borderColor": "clear",
+      "Widget.hoverForeground": "ink",
+      "Widget.foreground": "status",
+      "Breadcrumbs.foreground": "status",
+      "Widget.hoverBackground": "hover"
+    },
+    "alt": {
+      "MainWindow.background": "shell",
+      "MainToolbar.background": "shell",
+      "ToolWindow.Stripe.background": "shell",
+      "StatusBar.background": "shell",
+      "ToolWindow.background": "alternate",
+      "ToolWindow.Header.inactiveBackground": "alternate",
+      "Island.borderColor": "alternate",
+      "Borders.color": "edge",
+      "Borders.ContrastBorderColor": "edge",
+      "ToolWindow.Header.borderColor": "edge"
+    },
+    "Island": {
+      "borderColor": "panel"
+    },
+    "Tree": {
+      "background": "panel",
+      "textBackground": "panel",
+      "hash": "edge",
+      "foreground": "nav",
+      "textForeground": "nav",
+      "hoverBackground": "hover",
+      "selectionBackground": "selected",
+      "selectionForeground": "selectedInk",
+      "selectionInactiveBackground": "inactive",
+      "modifiedItemForeground": "link",
+      "errorForeground": "error"
+    },
+    "Panel": {
+      "background": "panel",
+      "foreground": "ink"
+    },
+    "EditorTabs": {
+      "background": "editor",
+      "underTabsBorderColor": "edge",
+      "hoverBackground": "hover",
+      "hoverInactiveBackground": "hover",
+      "underlinedTabBackground": "selected",
+      "selectedBackground": "selected",
+      "underlinedTabForeground": "selectedInk",
+      "inactiveUnderlinedTabBackground": "inactive",
+      "inactiveUnderlinedTabBorderColor": "inactive",
+      "underlinedBorderColor": "focus"
+    },
+    "Code": {
+      "Block.EditorPane.backgroundColor": "editor"
+    },
+    "Popup": {
+      "background": "surface",
+      "Advertiser.background": "surface",
+      "Header.activeBackground": "surface",
+      "Header.inactiveBackground": "surface",
+      "Toolbar.background": "surface",
+      "borderColor": "rim",
+      "inactiveBorderColor": "rim",
+      "Advertiser.foreground": "muted",
+      "Header.inactiveForeground": "muted"
+    },
+    "AlertDialog": {
+      "background": "surface"
+    },
+    "Menu": {
+      "background": "surface",
+      "borderColor": "rim"
+    },
+    "MenuItem": {
+      "background": "surface"
+    },
+    "List": {
+      "background": "surface",
+      "foreground": "ink",
+      "hoverBackground": "hover",
+      "selectionBackground": "selected",
+      "selectionForeground": "selectedInk",
+      "selectionInactiveBackground": "inactive"
+    },
+    "ComboBox": {
+      "background": "surface"
+    },
+    "SearchEverywhere": {
+      "Header.background": "surface",
+      "List.settingsBackground": "surface",
+      "Advertiser.background": "surface",
+      "SearchField.background": "input",
+      "Advertiser.foreground": "muted",
+      "SearchField.infoForeground": "muted",
+      "Tab.selectedBackground": "selected",
+      "Tab.selectedForeground": "selectedInk"
+    },
+    "CompletionPopup": {
+      "Advertiser.background": "surface",
+      "foreground": "ink",
+      "Advertiser.foreground": "muted",
+      "selectionForeground": "selectedInk",
+      "selectionInactiveBackground": "inactive",
+      "selectionBackground": "completion",
+      "matchForeground": "match",
+      "matchSelectionForeground": "match"
+    },
+    "Notification": {
+      "background": "surface",
+      "Button.background": "surface",
+      "borderColor": "rim",
+      "Button.borderColor": "rim",
+      "foreground": "ink",
+      "Button.foreground": "ink",
+      "linkForeground": "link"
+    },
+    "TextField": {
+      "background": "input",
+      "foreground": "ink"
+    },
+    "Borders": {
+      "color": "edge",
+      "ContrastBorderColor": "edge"
+    },
+    "Component": {
+      "borderColor": "outline",
+      "focusedBorderColor": "focus",
+      "errorFocusColor": "error",
+      "warningFocusColor": "warning"
+    },
+    "Button": {
+      "startBorderColor": "outline",
+      "endBorderColor": "outline",
+      "default.startBackground": "brand",
+      "default.endBackground": "brand",
+      "default.startBorderColor": "brand",
+      "default.endBorderColor": "brand",
+      "default.foreground": "white",
+      "Split.default.iconColor": "white"
+    },
+    "Label": {
+      "foreground": "ink",
+      "errorForeground": "error",
+      "warningForeground": "warning",
+      "successForeground": "success"
+    },
+    "RunWidget": {
+      "foreground": "ink",
+      "iconColor": "ink",
+      "hoverBackground": "hover",
+      "pressedBackground": "selected",
+      "runningIconColor": "white",
+      "runningBackground": "run"
+    },
+    "ActionButton": {
+      "hoverBackground": "hover",
+      "pressedBackground": "selected",
+      "focusedBorderColor": "focus"
+    },
+    "Link": {
+      "focusedBorderColor": "focus",
+      "activeForeground": "link",
+      "hoverForeground": "link",
+      "pressedForeground": "link",
+      "visitedForeground": "link"
+    }
+  }
+}

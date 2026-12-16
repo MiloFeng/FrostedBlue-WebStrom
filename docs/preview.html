@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frosted Blue · 雾蓝配色预览</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1660px;padding:clamp(14px,3vw,48px);background:#d6e0ee;color:#24364e;
+font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1{font-size:clamp(28px,3vw,42px);letter-spacing:-.045em;line-height:1.1;margin:0}
+p{margin:8px 0 24px;color:#405775}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+section{min-width:0;border-radius:17px;background:var(--shell);padding:0 7px;color:var(--ink);
+box-shadow:0 12px 36px #172b4d18;font-size:13px}
+header,footer,nav,.terminal{display:flex;align-items:center;padding:0 12px}
+header,footer{justify-content:space-between;color:var(--status);height:46px}
+h2{color:var(--ink);font-size:14px;font-weight:600}
+.lights{width:10px;height:10px;border-radius:50%;background:#fa7267;box-shadow:17px 0 #f4bf4f,34px 0 #52c368;margin-right:34px}
+.work{display:grid;grid-template-columns:clamp(128px,10vw,166px) minmax(0,1fr);gap:7px}
+aside,article,.terminal{border-radius:12px}
+aside{background:var(--panel);color:var(--nav);padding:8px;line-height:2.1}
+aside strong,.terminal strong{margin:0 6px}
+.file{background:var(--tab);color:var(--active);border-radius:6px;padding-left:36px}
+article{background:var(--paper);overflow:hidden}
+nav{height:42px;color:var(--status)}
+nav span{color:var(--active);background:var(--tab);border-radius:7px;padding:4px 10px;border-bottom:2px solid var(--focus)}
+pre,code{font:clamp(12px,1vw,15px)/1.58 "JetBrains Mono",Menlo,Consolas,monospace}
+pre{margin:0 0 14px;overflow:auto}
+pre .line{display:block;min-height:1.58em;padding-right:10px}
+pre .line:nth-child(2){font-style:italic}
+pre .line:nth-child(10){background:var(--row)}
+i{font-style:normal;display:inline-block;width:3.4em;color:var(--gutter);padding-right:1.2em;text-align:right;user-select:none}
+.terminal{margin-top:7px;background:var(--term);color:var(--console);padding:14px 8px;gap:14px;flex-wrap:wrap}
+code{font-size:12px}
+code span{color:var(--green)}u{color:var(--blue)}
+.ansi{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;margin-left:auto;padding-right:8px}
+b{width:clamp(10px,1.1vw,17px);aspect-ratio:1;border-radius:3px}
+footer{height:32px;font-size:12px}
+@media(max-width:1120px){main{grid-template-columns:minmax(0,1fr)}body{max-width:820px}pre{font-size:14px}}
+@media(max-width:580px){.work{display:block}aside{display:none}pre{font-size:12px}header{font-size:11px}
+.ansi{margin:0 auto}.terminal{gap:6px}header,footer{padding:0 6px}}
+</style>
+<h1>Frosted Blue</h1>
+<p>雾蓝 · WebStorm 双色预览　同一份 Vue 文件，使用插件实际色值模拟显示。</p>
+<main><section style="--shell:#080B13;--panel:#151C28;--nav:#C9D6E6;--tab:#2A3648;--active:#F2F7FF;--status:#B9C8DC;--ink:#DCE5F2;--paper:#10161F;--gutter:#66798F;--row:#1A2230;--term:#151C28;--focus:#79B0E8;--console:#DCE5F2;--keyword:#9A8BF2;--type:#5FC3C0;--property:#D3B273;--call:#79B0E8;--string:#8FC978;--number:#E09A64;--param:#DFA8C8;--tag:#8AA4C8;--component:#6FC9E0;--accent:#DC8ECF;--comment:#8590AE;--green:#8FC978;--blue:#79B0E8">
+<header><span class="lights"></span><h2>Frosted Blue Dark</h2><span>⑂ &nbsp;main</span></header>
+<div class="work">
+<aside><strong>Project</strong><br>⌄ &nbsp; forecast<br>　⌄ &nbsp; src
+<div class="file">App.vue</div>　　 main.ts<br>　　 style.css<br>　 package.json</aside>
+<article><nav><span>App.vue　×</span>　 main.ts</nav><pre><span class="line"><i>1</i><span style="color:var(--tag)">&lt;script</span> <span style="color:var(--property)">setup</span> <span style="color:var(--property)">lang</span>=<span style="color:var(--string)">"ts"</span>&gt;</span><span class="line"><i>2</i><span style="color:var(--comment)">// First light over the bay</span></span><span class="line"><i>3</i><span style="color:var(--keyword)">interface</span> <span style="color:var(--type)">Forecast</span> {</span><span class="line"><i>4</i>  <span style="color:var(--property)">city</span>: <span style="color:var(--type)">string</span></span><span class="line"><i>5</i>  <span style="color:var(--property)">temp</span>: <span style="color:var(--type)">number</span></span><span class="line"><i>6</i>}</span><span class="line"><i>7</i></span><span class="line"><i>8</i><span style="color:var(--keyword)">const</span> <span style="color:var(--call)">format</span> = (<span style="color:var(--param)">day</span>: <span style="color:var(--type)">Forecast</span>) =&gt;</span><span class="line"><i>9</i>  <span style="color:var(--string)">`</span><span style="color:var(--number)">${</span><span style="color:var(--param)">day</span>.<span style="color:var(--property)">city</span><span style="color:var(--number)">}</span> <span style="color:var(--number)">${</span><span style="color:var(--param)">day</span>.<span style="color:var(--property)">temp</span><span style="color:var(--number)">}</span><span style="color:var(--string)">°C`</span></span><span class="line"><i>10</i><span style="color:var(--keyword)">const</span> today = <span style="color:var(--call)">format</span>({</span><span class="line"><i>11</i>  <span style="color:var(--property)">city</span>: <span style="color:var(--string)">'Shanghai'</span>, <span style="color:var(--property)">temp</span>: <span style="color:var(--number)">18</span></span><span class="line"><i>12</i>})</span><span class="line"><i>13</i><span style="color:var(--tag)">&lt;/script</span>&gt;</span><span class="line"><i>14</i></span><span class="line"><i>15</i><span style="color:var(--tag)">&lt;template</span>&gt;</span><span class="line"><i>16</i>  <span style="color:var(--component)">&lt;Weather</span> <span style="color:var(--property)">v-if</span>=<span style="color:var(--string)">"today"</span>&gt;</span><span class="line"><i>17</i>    <span style="color:var(--accent)">{{</span> today <span style="color:var(--accent)">}}</span></span><span class="line"><i>18</i>  <span style="color:var(--component)">&lt;/Weather</span>&gt;</span><span class="line"><i>19</i><span style="color:var(--tag)">&lt;/template</span>&gt;</span></pre></article>
+</div>
+<div class="terminal"><strong>Terminal</strong><code><span>❯</span> pnpm dev<br><span>✓</span> Ready　 <u>localhost:5173</u></code>
+<div class="ansi" aria-label="ANSI 16"><b title="BLACK #4E5E75" style="background:#4E5E75"></b><b title="RED #F5798A" style="background:#F5798A"></b><b title="GREEN #8FC978" style="background:#8FC978"></b><b title="YELLOW #E5B775" style="background:#E5B775"></b><b title="BLUE #79B0E8" style="background:#79B0E8"></b><b title="MAGENTA #C29BEE" style="background:#C29BEE"></b><b title="CYAN #5FC3C0" style="background:#5FC3C0"></b><b title="WHITE #C9D6E6" style="background:#C9D6E6"></b><b title="BLACK_BRIGHT #7C8FA6" style="background:#7C8FA6"></b><b title="RED_BRIGHT #FF9AA8" style="background:#FF9AA8"></b><b title="GREEN_BRIGHT #A9DB94" style="background:#A9DB94"></b><b title="YELLOW_BRIGHT #F2CC90" style="background:#F2CC90"></b><b title="BLUE_BRIGHT #9CC7F2" style="background:#9CC7F2"></b><b title="MAGENTA_BRIGHT #D4B4F7" style="background:#D4B4F7"></b><b title="CYAN_BRIGHT #7FD6D3" style="background:#7FD6D3"></b><b title="WHITE_BRIGHT #EEF3FA" style="background:#EEF3FA"></b></div></div>
+<footer>src　›　App.vue <span>Vue　 UTF-8　 LF</span></footer>
+</section>
+<section style="--shell:#E6ECF5;--panel:#EEF3F9;--nav:#334965;--tab:#CBDFFB;--active:#102C52;--status:#405775;--ink:#24364E;--paper:#F7F9FC;--gutter:#647893;--row:#EAF1FA;--term:#EEF3F9;--focus:#2D6BCF;--console:#24364E;--keyword:#7349AB;--type:#086B70;--property:#865909;--call:#215FA9;--string:#316E35;--number:#9F4B14;--param:#8B426D;--tag:#42618A;--component:#14657E;--accent:#983A82;--comment:#60728B;--green:#306B28;--blue:#215FA9">
+<header><span class="lights"></span><h2>Frosted Blue Light</h2><span>⑂ &nbsp;main</span></header>
+<div class="work">
+<aside><strong>Project</strong><br>⌄ &nbsp; forecast<br>　⌄ &nbsp; src
+<div class="file">App.vue</div>　　 main.ts<br>　　 style.css<br>　 package.json</aside>
+<article><nav><span>App.vue　×</span>　 main.ts</nav><pre><span class="line"><i>1</i><span style="color:var(--tag)">&lt;script</span> <span style="color:var(--property)">setup</span> <span style="color:var(--property)">lang</span>=<span style="color:var(--string)">"ts"</span>&gt;</span><span class="line"><i>2</i><span style="color:var(--comment)">// First light over the bay</span></span><span class="line"><i>3</i><span style="color:var(--keyword)">interface</span> <span style="color:var(--type)">Forecast</span> {</span><span class="line"><i>4</i>  <span style="color:var(--property)">city</span>: <span style="color:var(--type)">string</span></span><span class="line"><i>5</i>  <span style="color:var(--property)">temp</span>: <span style="color:var(--type)">number</span></span><span class="line"><i>6</i>}</span><span class="line"><i>7</i></span><span class="line"><i>8</i><span style="color:var(--keyword)">const</span> <span style="color:var(--call)">format</span> = (<span style="color:var(--param)">day</span>: <span style="color:var(--type)">Forecast</span>) =&gt;</span><span class="line"><i>9</i>  <span style="color:var(--string)">`</span><span style="color:var(--number)">${</span><span style="color:var(--param)">day</span>.<span style="color:var(--property)">city</span><span style="color:var(--number)">}</span> <span style="color:var(--number)">${</span><span style="color:var(--param)">day</span>.<span style="color:var(--property)">temp</span><span style="color:var(--number)">}</span><span style="color:var(--string)">°C`</span></span><span class="line"><i>10</i><span style="color:var(--keyword)">const</span> today = <span style="color:var(--call)">format</span>({</span><span class="line"><i>11</i>  <span style="color:var(--property)">city</span>: <span style="color:var(--string)">'Shanghai'</span>, <span style="color:var(--property)">temp</span>: <span style="color:var(--number)">18</span></span><span class="line"><i>12</i>})</span><span class="line"><i>13</i><span style="color:var(--tag)">&lt;/script</span>&gt;</span><span class="line"><i>14</i></span><span class="line"><i>15</i><span style="color:var(--tag)">&lt;template</span>&gt;</span><span class="line"><i>16</i>  <span style="color:var(--component)">&lt;Weather</span> <span style="color:var(--property)">v-if</span>=<span style="color:var(--string)">"today"</span>&gt;</span><span class="line"><i>17</i>    <span style="color:var(--accent)">{{</span> today <span style="color:var(--accent)">}}</span></span><span class="line"><i>18</i>  <span style="color:var(--component)">&lt;/Weather</span>&gt;</span><span class="line"><i>19</i><span style="color:var(--tag)">&lt;/template</span>&gt;</span></pre></article>
+</div>
+<div class="terminal"><strong>Terminal</strong><code><span>❯</span> pnpm dev<br><span>✓</span> Ready　 <u>localhost:5173</u></code>
+<div class="ansi" aria-label="ANSI 16"><b title="BLACK #24364E" style="background:#24364E"></b><b title="RED #B22E48" style="background:#B22E48"></b><b title="GREEN #306B28" style="background:#306B28"></b><b title="YELLOW #835613" style="background:#835613"></b><b title="BLUE #215FA9" style="background:#215FA9"></b><b title="MAGENTA #80469B" style="background:#80469B"></b><b title="CYAN #07696E" style="background:#07696E"></b><b title="WHITE #596A80" style="background:#596A80"></b><b title="BLACK_BRIGHT #536987" style="background:#536987"></b><b title="RED_BRIGHT #C62646" style="background:#C62646"></b><b title="GREEN_BRIGHT #246920" style="background:#246920"></b><b title="YELLOW_BRIGHT #955406" style="background:#955406"></b><b title="BLUE_BRIGHT #124EB2" style="background:#124EB2"></b><b title="MAGENTA_BRIGHT #7736A4" style="background:#7736A4"></b><b title="CYAN_BRIGHT #096571" style="background:#096571"></b><b title="WHITE_BRIGHT #405775" style="background:#405775"></b></div></div>
+<footer>src　›　App.vue <span>Vue　 UTF-8　 LF</span></footer>
+</section></main></html>

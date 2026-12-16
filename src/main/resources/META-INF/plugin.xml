@@ -1,0 +1,28 @@
+<idea-plugin>
+  <id>com.milofeng.frostedblue</id>
+  <name>Frosted Blue</name>
+  <version>1.0.0</version>
+  <vendor email="milo.fengtao@gmail.com" url="https://github.com/MiloFeng/FrostedBlue-WebStrom">MiloFeng</vendor>
+  <description><![CDATA[
+    <p>Dark and light blue themes for WebStorm, each with a matching editor color scheme and a 16-color terminal palette.</p>
+    <p>Choose <b>Frosted Blue Dark</b> for slate-blue panels or <b>Frosted Blue Light</b> for an ice-blue workspace.
+    Enable <b>Sync with OS</b> in Appearance settings and assign each theme to its corresponding system mode.</p>
+    <p>Designed for WebStorm and all other IntelliJ Platform-based JetBrains IDEs from 2024.1 onward.
+    Both themes style the New UI and inherit the Islands layout where available.</p>
+  ]]></description>
+  <change-notes><![CDATA[
+    <p><b>1.0.0</b> &ndash; Initial release</p>
+    <ul>
+      <li>Added Frosted Blue Dark and Frosted Blue Light with matching editor and terminal colors.</li>
+      <li>Added New UI colors for tabs, tool windows, search results and code completion.</li>
+    </ul>
+  ]]></change-notes>
+  <idea-version since-build="241"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.milofeng.frostedblue.dark" path="/themes/frosted-blue-dark.theme.json"/>
+    <themeProvider id="com.milofeng.frostedblue.light" path="/themes/frosted-blue-light.theme.json"/>
+    <bundledColorScheme id="Frosted Blue Dark" path="/themes/frosted-blue-dark"/>
+    <bundledColorScheme id="Frosted Blue Light" path="/themes/frosted-blue-light"/>
+  </extensions>
+</idea-plugin>
